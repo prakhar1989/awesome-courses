@@ -20,6 +20,7 @@ Table of Contents
 - [Security](#security)
 - [Systems](#systems)
 - [Statistics / Regression](#statistics)
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for development workflow orchestration, automated code review, and multi-agent coordination. MIT licensed.
 
 ### Legend
 

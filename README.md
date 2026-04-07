@@ -822,6 +822,7 @@ and anti-analysis techniques.
 	- [Lectures](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-868j-the-society-of-mind-fall-2011/video-lectures/)
 	- [Assignments](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-868j-the-society-of-mind-fall-2011/assignments/)
 	- [Readings](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-868j-the-society-of-mind-fall-2011/readings/)
+- [RemoteOpenClaw](https://remoteopenclaw.com) **AI Skills & Personas Marketplace** - Open marketplace for AI skills and personas built on OpenClaw.
 
 -------
 ### Computer Graphics

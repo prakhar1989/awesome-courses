@@ -6,6 +6,18 @@ Introduction
 
 There are a lot of ~~hidden~~ treasures lying within university pages scattered across the internet. This list is an attempt to bring to light those awesome CS courses which make their high-quality materials, i.e. assignments, lectures, notes, readings and examinations, available online for free.
 
+Where do I begin?
+------------------
+
+This is a maintained fork of [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses). Every link here has been checked, and the dead ones were repaired — swapped for a Wayback Machine archive, a live replacement, or removed outright — so what you click is more likely to actually work.
+
+Browse by subject in the [Table of Contents](#table-of-contents) below, and check the [Legend](#legend) for what each icon on a course means (videos, notes, assignments, readings). A few starting points if you're not sure where to look:
+
+- New to CS entirely → [Introduction to CS](#introduction-to-cs)
+- Want a solid foundation in algorithms → [Algorithms](#algorithms)
+- Curious about machine learning → [Machine Learning](#machine-learning)
+- Want to understand how computers actually work → [Systems](#systems)
+
 Table of Contents
 -----------------
 

@@ -9,6 +9,7 @@ There are a lot of ~~hidden~~ treasures lying within university pages scattered 
 Table of Contents
 -----------------
 
+- [AI for Software Engineering](#ai-for-software-engineering)
 - [Algorithms](#algorithms)
 - [Artificial Intelligence](#artificial-intelligence)
 - [Computer Graphics](#computer-graphics)
@@ -799,6 +800,22 @@ and anti-analysis techniques.
 	- [Final Projects](http://css.csail.mit.edu/6.858/2014/projects.html)
 - [18-636](https://courseware.stanford.edu/pg/courses/334553/18636-spring-2013) **Browser Security** *Stanford* <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png" width="20" height="20" alt="Lecture Videos" title="Lecture Videos" /> <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4dd.png" width="20" height="20" alt="Lecture Notes" title="Lecture Notes" />
 	- The Web continues to grow in popularity as platform for retail transactions, financial services, and rapidly evolving forms of communication. It is becoming an increasingly attractive target for attackers who wish to compromise users' systems or steal data from other sites. Browser vendors must stay ahead of these attacks by providing features that support secure web applications. This course will study vulnerabilities in existing web browsers and the applications they render, as well as new technologies that enable web applications that were never before possible. The material will be largely based on current research problems, and students will be expected to criticize and improve existing defenses. Topics of study include (but are not limited to) browser encryption, JavaScript security, plug-in security, sandboxing, web mashups, and authentication.
+
+-------
+### AI for Software Engineering
+
+A longer list of university and online courses on this topic is maintained at [Awesome AI4SE Courses](https://github.com/nashid/awesome-ai4se-courses).
+
+- [11-891](https://cmu-codegen.github.io/f2025/) **Neural Code Generation** *Carnegie Mellon University* <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4dd.png" width="20" height="20" alt="Lecture Notes" title="Lecture Notes" /> <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4da.png" width="20" height="20" alt="Readings" title="Readings" />
+	- Modeling and synthesizing programs with deep learning, with an emphasis on neural language models: pretraining, fine-tuning, inference and evaluation of code models, and research on agents, reliability and formal verification. Taught by Daniel Fried.
+	- [Slides and readings](https://cmu-codegen.github.io/f2025/)
+- [17-316/616](https://ai-developer-tools.github.io/) **AI Tools for Software Development** *Carnegie Mellon University* <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4dd.png" width="20" height="20" alt="Lecture Notes" title="Lecture Notes" /> <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4bb.png" width="20" height="20" alt="Assignments" title="Assignments" /> <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4da.png" width="20" height="20" alt="Readings" title="Readings" />
+	- Students use AI-based developer tools across the software development lifecycle, including coding, code review, project management, testing and security, and analyze their effect on productivity. Taught by Austin Henley and Andrew Begel.
+	- [Assignments](https://ai-developer-tools.github.io/assignments/HW1/)
+	- [Project](https://ai-developer-tools.github.io/project/p1/)
+- [CS 194/294-196](https://rdi.berkeley.edu/llm-agents/f24) **Large Language Model Agents** *UC Berkeley* <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4f9.png" width="20" height="20" alt="Lecture Videos" title="Lecture Videos" /> <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4dd.png" width="20" height="20" alt="Lecture Notes" title="Lecture Notes" />
+	- Lectures by researchers from academia and industry on LLM agents, covering reasoning, planning, tool use, agent frameworks, software agents and agent safety. Taught by Dawn Song and Xinyun Chen.
+	- [Lecture videos and slides](https://rdi.berkeley.edu/llm-agents/f24)
 
 -------
 ### Artificial Intelligence
